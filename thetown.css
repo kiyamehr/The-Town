@@ -1,0 +1,554 @@
+* {
+    border: 0;
+    padding: 0;
+    outline: 0;
+    margin: 0;
+}
+
+body {
+    margin-top: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: myFirstFont;
+    src: url(fonts/css/all.min.css);
+}
+/*********************** Header *****************************/
+.header {
+    background-image: url(./Images/the-town-bg-01-croped.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow-x: auto;
+    width: 100%;
+}
+
+/*top header*/
+
+.top-header {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 55% 15% 15% 15%;
+    margin-top: 12px;
+    width: 100%;
+    position: fixed;
+    top: 85px;
+    z-index: 10;
+}
+
+.top-header > p {
+    font-size: 23px;
+    font-weight: bold;
+    color: #8f8f8f;
+    padding-left: 100px;
+}
+
+.top-header > p:hover  {
+    cursor: default
+}
+
+.top-header > div > a {
+    color: #8f8f8f;
+    text-decoration: none;
+    font-size: 23px;
+    text-align: center;
+    position: relative;
+    transition: color 0.5s;
+}
+
+.top-header > div > a:hover {       /* animated underline "top-Header"*/
+    color: #3496d8;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.top-header > div > a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #3496d8;
+    transform-origin: bottom right;
+    transition: transform 0.25s ease-out;
+  }
+  
+  .top-header > div > a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+/************************** body-header **********************************/
+
+.body-header {
+    margin-top:  135px;
+    margin-bottom: 40px;
+    text-align: center;
+    z-index: 5;
+}
+
+.body-header > h1 {
+    color: white;
+    width: 10%;
+    text-shadow: 0 0 5px #000000b4;
+    margin: auto auto;
+    margin-bottom: 20px;
+}
+
+.body-header > p {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.body-header > h1:hover, .body-header > p:hover {
+    cursor: default;
+}
+/*******************************scroll header*******************************/
+
+.scroll-header {
+    text-align: center;
+    width: 100%;
+    z-index: 5;
+}
+
+.scroll-header > a > span{
+    font-size: 70px;
+    width: 70px;
+    text-align: center;
+    text-decoration: none;
+    color: #c57e7d;
+    border-radius: 50%;
+    background-color: white;
+    margin-bottom: 45px;
+    margin-top: 20px;
+    transition: all 0.5s;
+}
+
+.scroll-header > a > span:hover {
+    color: white;
+    background-color: #3496d8;
+}
+
+.scroll-header > a > span:active {
+    transform: scale(1.05);
+}
+
+/************************ introductions ********************************/
+.introductions {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 50% 50%;
+    z-index: 5;
+    margin-top: 60px;
+}
+
+.img-introductions {
+    width: 100%;
+    text-align: center;
+    margin: auto auto;
+}
+
+.img-introductions > img{
+    border-radius: 10px;
+    width: 430px;
+    height: 320px;
+
+}
+
+.describe-introductions {
+    color: #8f8f8f;
+
+}
+
+.describe-introductions > p > span {
+    font-weight: bold;
+}
+
+
+
+.read-more {
+    margin-top: 30px;
+    width: 1px;
+}
+
+.read-more-button {             /* animated "readmore" button  */
+    display: inline-block;
+    border-radius: 80px;
+    background-color: #3496d8;
+    border: none;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 28px;
+    padding: 20px;
+    width: 200px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 5px;
+  }
+  
+  .read-more-button span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+  }
+  
+  .read-more-button span:after {
+    content: '\00bb';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -20px;
+    transition: 0.5s;
+  }
+  
+  .read-more-button:hover span {
+    padding-right: 25px;
+  }
+  
+  .read-more-button:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+
+
+/********************************* Our Work ********************************/
+.rasht-detail {
+    display: grid;
+    justify-content: top;
+    align-items: center;
+    grid-template-columns: 33.3% 33.3% 33.3%;
+}
+
+.bus , .bicycle, .building {
+    text-align: center;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 50px;
+    cursor: default;
+}
+
+.bus > p, .bicycle > p, .building > p {
+    text-align: justify;
+    color: #8f8f8f;
+    font-size: 14px;
+}
+
+.bus > p > span, .bicycle > p > span, .building > p > span {
+    color: #8f8f8f;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.building > p > a {
+    color: #554db2;
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+.bus > img , .bicycle > img, .building > img {
+    border-radius: 10px;
+    width: 70px;
+    height: 70px;
+    margin-bottom: 30px;
+}
+
+.bus {
+    margin-top: 55px;
+}
+
+.bicycle {
+    margin-top: 40px;
+}
+
+.building {
+    margin-top: 105px;
+}
+
+/********************************** nickname *****************************/
+
+.nickname {
+    width: 100%;
+    display: block;
+    text-align: center;
+    margin-top: 75px;
+    cursor: default;
+    z-index: 5;
+}
+
+.nickname-head {
+    color: #3496d8;
+    font-size: 23px;
+}
+
+.nickname-head > p > span {
+    font-weight: bold;
+}
+
+.nickname-describe {
+    width: 55%;
+    margin: auto auto;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.nickname-describe > p {
+    color: #8f8f8f;
+    font-size: 16px;
+}
+
+.nickname-describe > p > span {
+    color: #8f8f8f;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/************************ funs-rasht ***********************************/
+
+.funs-rasht {
+    width: 100%;
+    z-index: 5;
+}
+
+.funs-imageBox {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: 20% 20% 20% 20% 20% ;
+}
+
+
+.funs-image {
+    margin: auto auto;
+    margin-top: 70px;
+}
+
+.funs-image > img {
+    width: 180px;
+    height: 240px;
+    border-radius: 10px;
+}
+
+/* navigation */
+
+.circle-navigation {
+    width: 100%;
+    padding: 2.5% 0;
+    text-align: center;
+}
+
+.dot {
+    height: 20px;
+    width: 20px;
+    background-color: #8f8f8f;
+    border-radius: 50%;
+    display: inline-block;
+    margin-left: 4px;
+    margin-right: 4px;
+    transition: all 0.5s;
+}
+
+.dot:hover {
+    background-color: #3496d8;
+    cursor: pointer;
+}
+
+.dot:active {
+    transform: scale(1.1);
+}
+
+/************************** Footer **********************************/
+/*contact us*/
+
+.thetown-footer {
+    background-image: url(./Images/the-town-bg-croped-02.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: default;
+    overflow-x: auto;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    width: 100%;
+}
+
+.contact-us {
+    color: white;
+    margin-left: 100px;
+}
+
+.contact-us > span {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.thin-hr {
+    border: 0;
+    clear:both;
+    display:block;
+    width: 90%;     
+    text-align: center;          
+    background-color:#FFFFFF;
+    height: 1px;
+}
+
+.thick-hr {
+    padding: 5px 0;
+    background-color:#FFFFFF;
+    width: 15%;
+}
+
+/*contact text */
+.contact-us-text {
+    width: 100%;
+}
+
+.contact-us-text > p {
+    color: #ffffff;
+    margin-top: 40px;
+    margin-left: 100px;
+    font-size: 14px;
+}
+
+.contact-us-text > p > span {
+    font-weight: bold;
+}
+
+.contact-us-text > p > a {
+    font-weight: bold;
+    color: #554db2;
+    text-decoration: none;
+}
+
+/* mail phone*/
+
+.call-mail {
+    width: 100%;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: 50% 50%;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.call > p, .mail > p, .call > span, .mail > span  {
+    color: white;
+    display: inline-block;
+    margin: auto auto;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 25px;
+    transition: all 0.5s;
+}
+
+.call > p, .mail > p {
+    font-size: 50px;
+}
+
+.call:hover span{
+    color: #3496d8;
+    cursor: pointer;
+}
+
+.call:hover p{
+    color: #3496d8;
+}
+
+.mail:hover span{
+    color: #3496d8;
+    cursor: pointer; 
+}
+
+.mail:hover p{
+    color: #3496d8;
+}
+
+.mail > span:active, .call >span:active {
+    transform: scale(1.05);
+}
+
+/*locaiton text*/
+.location-text{
+    width: 100%;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: 50% 50%;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.location > p, .location > span  {
+    color: white;
+    display: inline-block;
+    margin: auto auto;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 25px;
+    transition: all 0.5s;
+}
+
+.location > p {
+    font-size: 50px;
+}
+
+.location:hover span{
+    color: #3496d8;
+    cursor: pointer;
+}
+
+.location:hover p{
+    color: #3496d8;
+}
+
+.text  {
+    text-align: center;
+    width: 100%;
+}
+
+.text > input {
+    width: 200px;
+    height: 30px;
+    border-radius: 4px;
+    background-color: transparent;
+    border: solid 1px white;
+    color: white;
+    padding: 3px 10px 3px 29px;
+    margin-right: 5px;
+    transform: all 0.5s;
+}
+
+.text > input:focus {
+    border: 1px solid #3496d8;
+}
+
+.text > input::placeholder {
+    color: white;
+}
+
+.text > button {
+    background-color: #e9e9ed;
+    padding: 11px 32px;
+    border-radius: 6px;
+    transition: all 0.5s;
+}
+
+.text > button:hover {
+    background-color: #a2a2a5;
+}
+
+.text > button:active {
+    padding: 10px 30px;
+}
+
+/********************* Media Queries *************************/
